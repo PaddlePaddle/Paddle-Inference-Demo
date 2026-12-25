@@ -25,10 +25,10 @@ DEFINE_bool(serialize, false, "serialize");
 DEFINE_bool(tuned_dynamic_shape, false, "use tuned dynamic shape");
 DEFINE_bool(tune, false, "tune to get shape range.");
 DEFINE_bool(allow_build_at_runtime, true, "allow rebuild trt engine at runtime");
-DEFINE_string(hs, "224", "input heights, separeted by ':'");
-DEFINE_string(ws, "224", "input widths, separeted by ':'");
-DEFINE_string(no_seen_hs, "224", "no seen input heights, separeted by ':'");
-DEFINE_string(no_seen_ws, "224", "no seen input widths, separeted by ':'");
+DEFINE_string(hs, "224", "input heights, separated by ':'");
+DEFINE_string(ws, "224", "input widths, separated by ':'");
+DEFINE_string(no_seen_hs, "224", "no seen input heights, separated by ':'");
+DEFINE_string(no_seen_ws, "224", "no seen input widths, separated by ':'");
 
 using Predictor = paddle_infer::Predictor;
 using Config = paddle_infer::Config;
